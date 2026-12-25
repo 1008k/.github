@@ -5,7 +5,7 @@ Project-specific contribution instructions take precedence over these common gui
 ## Issues and pull requests
 
 - Search existing issues and pull requests before opening a new one. Use issues for ongoing investigations, decisions worth retaining, or work spanning multiple pull requests. A self-contained pull request does not require a separate issue.
-- Explain the reason for a change, its scope, related issues or documentation, and verification results in the pull request. Keep its description and acceptance criteria current as the work evolves.
+- Explain the reason for a change, its scope, related issues or documentation, and verification results in the pull request. When opening or updating a pull request, review the full diff against the base branch and keep its title, description, acceptance criteria, and verification results aligned with the overall change.
 - Group related changes within a reviewable scope. Separate changes when their responsibilities, risks, rollback requirements, urgency, or review scope differ.
 - Open a pull request when the changes and essential checks are ready. Use a draft when early feedback is useful.
 - Explain why generated files are tracked and how to regenerate them. Describe the need and impact of changes involving external communication, analytics, deployment, permissions, or persistent data.
