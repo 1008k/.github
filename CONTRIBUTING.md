@@ -1,20 +1,20 @@
-# Contributing
+# コントリビューションガイド
 
-Project-specific contribution instructions take precedence over these common guidelines. Read the project's README and documentation before making changes.
+プロジェクト固有のルールを優先する。変更前に対象プロジェクトのREADMEと関連文書を確認する。
 
-## Issues and pull requests
+## Issue・PR
 
-- Search existing issues and pull requests before opening a new one. Use issues for ongoing investigations, decisions worth retaining, or work spanning multiple pull requests. A self-contained pull request does not require a separate issue.
-- Explain the reason for a change, its scope, related issues or documentation, and verification results in the pull request. When opening or updating a pull request, review the full diff against the base branch and keep its title, description, acceptance criteria, and verification results aligned with the overall change.
-- Group related changes within a reviewable scope. Separate changes when their responsibilities, risks, rollback requirements, urgency, or review scope differ.
-- Open a pull request when the changes and essential checks are ready. Use a draft when early feedback is useful.
-- Explain why generated files are tracked and how to regenerate them. Describe the need and impact of changes involving external communication, analytics, deployment, permissions, or persistent data.
+- 新規作成前に既存のIssue・PRを確認する。継続的な調査、記録すべき判断、複数のPRにまたがる作業にはIssueを使う。単独で完結するPRに別途Issueを作る必要はない。
+- PRには変更理由、対象範囲、関連Issue・文書、検証結果を記載する。PRの作成・更新時はベースブランチとの差分全体を確認し、タイトル・本文・受け入れ条件・検証結果を変更内容と整合させる。
+- 関連する変更はレビュー可能な範囲にまとめる。責務、リスク、ロールバック要件、緊急度、レビュー範囲が異なる変更は分ける。
+- 変更と必要な検証が揃った段階でPRを作成する。早期のフィードバックが有用な場合はDraft PRを使う。
+- 生成ファイルをGitで管理する理由と再生成方法を示す。外部通信、アクセス解析、デプロイ、権限、永続データに関わる変更は必要性と影響を説明する。
 
-## Review and merge
+## レビュー・マージ
 
-- Apply the same standards to human-authored and automatically generated changes. Address related feedback in the existing pull request where practical; consolidate related follow-up work.
-- Request a fresh review after material updates to a ready pull request when the latest changes have not been reviewed. Avoid duplicate requests while a review is in progress. Reply with changes and relevant verification results, resolve addressed threads, and leave pending decisions open.
-- Evaluate feedback against concrete failure conditions, user impact, requirements, and overall complexity. Prefer fixes that address the underlying issue without unnecessary complexity.
-- Before merging, check documentation consistency, relevant verification results, and outstanding review findings. Match verification effort to the risk of the change.
+- 人による変更と自動生成された変更に同じ基準を適用する。関連する指摘は可能な限り既存PRで対応し、関連する追加作業をまとめる。
+- レビュー可能なPRに重要な修正を加え、最新の変更が未レビューの場合は再レビューを依頼する。レビュー進行中の重複依頼は避ける。変更内容と関連する検証結果を返信し、対応済みのスレッドを解決する。判断待ちのスレッドは開いたままにする。
+- 指摘は具体的な不具合の発生条件、利用者への影響、要件、全体の複雑さを踏まえて評価する。不要な複雑さを増やさず、根本原因を解消する修正を優先する。
+- マージ前に文書の整合性、関連する検証結果、未対応のレビュー指摘を確認する。検証の範囲は変更のリスクに応じて決める。
 
-For support, see [SUPPORT.md](https://github.com/1008k/.github/blob/main/SUPPORT.md). Report vulnerabilities privately according to the [security policy](https://github.com/1008k/.github/blob/main/SECURITY.md).
+サポートについては [SUPPORT.md](https://github.com/1008k/.github/blob/main/SUPPORT.md) を参照する。脆弱性は [セキュリティポリシー](https://github.com/1008k/.github/blob/main/SECURITY.md) に従って非公開で報告する。
